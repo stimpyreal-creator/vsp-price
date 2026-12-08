@@ -295,6 +295,14 @@
       "purchase_unit": "Тонна",
       "purchase_price": 60000.0,
       "piece_weight_kg": 7.0
+    },
+    {
+      "id": 41,
+      "name": "Рамный рельс с остряком для СП Р65 1/7",
+      "condition": "Новое",
+      "purchase_unit": "Штука",
+      "purchase_price": 250000.0,
+      "piece_weight_kg": 1500.0
     }
   ]
 }

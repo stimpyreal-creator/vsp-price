@@ -308,7 +308,7 @@
       "id": 42,
       "name": "Стрелочный перевод Р-65 1/9 (без износа, полная комплектация)",
       "condition": "Новое",
-      "purchase_unit": "Тонна",
+      "purchase_unit": "Штука",
       "purchase_price": 1400000.0,
       "piece_weight_kg": 12000.0
     }
